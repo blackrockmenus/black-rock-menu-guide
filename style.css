@@ -1,0 +1,12 @@
+
+body{font-family:Georgia,serif;margin:0;color:#222;background:#faf7f2;line-height:1.65}
+header{background:#1d1710;color:#f5ead9;padding:2.2rem 1rem;text-align:center}
+header a{color:#f5ead9;text-decoration:none}
+nav{background:#2c2115;padding:.6rem;text-align:center}
+nav a{color:#e8d5b5;margin:0 .8rem;text-decoration:none;font-size:.95rem}
+main{max-width:760px;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:2rem;line-height:1.25} h2{margin-top:2rem}
+img.hero{width:100%;border-radius:12px;margin:1rem 0}
+.card{background:#fff;border:1px solid #e5d9c5;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+a{color:#8a5a12} footer{text-align:center;color:#777;padding:2rem 1rem;font-size:.9rem}
+table{width:100%;border-collapse:collapse;background:#fff} td,th{border:1px solid #e5d9c5;padding:.5rem;text-align:left}
